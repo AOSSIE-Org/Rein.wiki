@@ -1,12 +1,12 @@
 1. Scope
 
 - This is a **cross-platform remote control application**, implemented using **TypeScript**.
-- Preferably, a **single server** is responsible for:
+- Preferably, a **single port** is responsible for:
   - Serving the frontend.
   - Receiving and injecting remote input events.
 
 - Intended for **LAN usage only**.
-- **No system-level dependencies may be assumed to exist**.
+- Avoids system-level dependencies when possible.
 
 ---
 
