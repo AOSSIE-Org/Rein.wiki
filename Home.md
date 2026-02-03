@@ -1,4 +1,4 @@
-e
+1. Scope
 
 - This is a **cross-platform remote control application**, implemented using **TypeScript**.
 - Preferably, a **single server** is responsible for:
