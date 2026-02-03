@@ -94,6 +94,7 @@ Layout order (top → bottom):
 
 - Mode toggle (Cursor / Scroll)
 - Right click
+- keyboard toggle [New]
 
 ---
 
