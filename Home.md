@@ -1,3 +1,12 @@
+
+## Demo
+
+
+https://github.com/user-attachments/assets/30129cfe-424e-4f45-a5e2-4ccc4731d69d
+
+> Current prototype is implementation of the core (partial) specification.
+
+
 1. Scope
 
 - This is a **cross-platform remote control application**, implemented using **TypeScript**.
