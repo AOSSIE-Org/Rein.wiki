@@ -1,16 +1,5 @@
 
 
-Project repository: [https://github.com/imxade/rein](https://github.com/imxade/rein)
-
-> Current prototype is implementation of the core (partial) specification.
-
-## Demo
-
-
-https://github.com/user-attachments/assets/30129cfe-424e-4f45-a5e2-4ccc4731d69d
-
-
-
 ## 1. Specification Comes First
 
 * The [specification](./) **must be read and understood** before making changes.
