@@ -44,7 +44,6 @@ These must be implemented and verified **before** UI polish or configuration UX.
 
 - Toggles: [New]
   - Inverse scroll
-  - always on keyboard
 
 - Default values shown on first launch.
 - User can modify and save values.
