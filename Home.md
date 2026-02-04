@@ -120,6 +120,7 @@ Layout order (top → bottom):
   - Fn
   - Media keys
   - Arrow keys
+  - print screen
 
 ---
 
