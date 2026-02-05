@@ -38,4 +38,5 @@
 - Position for all elements except ControlKeys is fixed
 - ControlKeys will get attach on top of the keyboard when it appears
 - ControlKey onwards all the grid cells will be filled with a total of 36 buttons as per section
+- Use daisyUI components and no need to use custom colors
 
