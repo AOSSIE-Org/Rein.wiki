@@ -110,14 +110,13 @@ Layout order (top → bottom):
 
 - Keys commonly missing from mobile keyboards.
 - Includes (but is not limited to):
-  - Backspace
   - Delete
   - Windows / Meta
   - Ctrl
   - Shift
   - Alt
   - Tab
-  - Fn
+  - Fn (12)
   - Media keys
   - Arrow keys
   - print screen
