@@ -30,7 +30,10 @@
 
 ### 1. Toggle keyboard layout
 
-- <img width="30%" alt="ui_mockup" src="https://github.com/user-attachments/assets/cdbaf640-b00c-4907-a3ea-75ffcb786825" />
+<div style="text-align: center;">
+  <img width="30%" alt="ui_mockup" src="https://github.com/user-attachments/assets/cdbaf640-b00c-4907-a3ea-75ffcb786825" />
+</div>
+
 - Keyboard can be turned on and off with a toggle in ControlKeys
 - Position for all elements except ControlKeys is fixed
 - ControlKeys will get attach on top of the keyboard when it appears
