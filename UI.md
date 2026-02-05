@@ -39,6 +39,9 @@
 - ControlKeys will get attach on top of the keyboard when it appears
 - ControlKey onwards all the grid cells will be filled with a total of 36 buttons as per section
 - Use daisyUI components and no need to use custom colors
+- 2 layers of grid is covered by "arrows and rest" and "fn keys", i.e. 12 keys each.
+- For arrow keys put upward arrow on top of other three
+> Make sure to include a showcase video in PR
 
 ### 2. Other
 
