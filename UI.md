@@ -40,3 +40,7 @@
 - ControlKey onwards all the grid cells will be filled with a total of 36 buttons as per section
 - Use daisyUI components and no need to use custom colors
 
+### 2. Other
+
+- Some other designs that might be referred in future as per userbase feedback
+- https://github.com/AOSSIE-Org/Rein/issues/14
