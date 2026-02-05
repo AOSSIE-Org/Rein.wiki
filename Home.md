@@ -86,20 +86,23 @@ Layout order (top → bottom):
 
 ## 6. Control Keys Section
 
-### 6.1 Controls
-
-- **Modifier control** with states:
-  - Hold
-  - Lock
-  - Release
+- **Modifier control**:
 
   > Intended for key combinations (e.g. Ctrl, Shift, Ctrl+Shift+V).
 
+  - Buffer to capture keys, value of buffer will be always visible in the trackpad region, and the trackpad behaviour wont be affected.
+  - States:
+   - Hold
+    - All keys pressed after will be captured in buffer not sent
+    - All keys captured will be displayed in the trackpad area
+   - Press
+    - Press and hold all captured keys
+   - Release
+    - Reset state and buffer
+
+
 - Copy
 - Paste
-
-  > Optimized for one-finger usage.
-
 - Mode toggle (Cursor / Scroll)
 - Right click
 - keyboard toggle [New]
