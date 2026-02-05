@@ -37,5 +37,5 @@
 - Keyboard can be turned on and off with a toggle in ControlKeys
 - Position for all elements except ControlKeys is fixed
 - ControlKeys will get attach on top of the keyboard when it appears
-- ControlKey onwards all the grid cells will be filled with 36 buttons as per section
+- ControlKey onwards all the grid cells will be filled with a total of 36 buttons as per section
 
