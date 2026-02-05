@@ -26,7 +26,7 @@
 
 ## Layout for /trackpad
 
-> 6x14 Grid for all pages
+- 6x14 Grid for all pages
 
 ### 1. Toggle keyboard layout
 
