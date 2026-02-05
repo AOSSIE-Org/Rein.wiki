@@ -5,7 +5,7 @@
   - Intended for key combinations (e.g. Ctrl, Shift, Ctrl+Shift+V).
   - Buffer to capture keys, value of buffer will be always visible in the trackpad region, and the trackpad behaviour wont be affected.
   - We can do it in the following 2 ways:
-    1. Toggle with States:
+    1. Toggle with States (preferred):
        - Hold
          - All keys pressed after will be captured in buffer not sent
          - All keys captured will be displayed in the trackpad area
