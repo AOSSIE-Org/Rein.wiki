@@ -4,8 +4,7 @@
 - **Press and hold**:
   - Intended for key combinations (e.g. Ctrl, Shift, Ctrl+Shift+V).
   - Buffer to capture keys, value of buffer will be always visible in the trackpad region, and the trackpad behaviour wont be affected.
-  - We can do it in the following 2 ways:
-    1. Toggle with States (preferred):
+  - Toggle with States (preferred):
        - Hold
          - All keys pressed after will be captured in buffer not sent
          - All keys captured will be displayed in the trackpad area
@@ -13,10 +12,12 @@
          - Press and hold all captured keys
        - Release
          - Reset state and buffer
+<!--
     2. Intuitive:
        - Pressing and holding a key for 1s will put it in a press and hold state and put it into buffer
        - Clicking the keys again will release them
        - Then we need modify the injection behavior and move it from keydown to keyup
+-->
 
 - Copy
 - Paste
