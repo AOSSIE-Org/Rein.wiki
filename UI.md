@@ -36,10 +36,10 @@
 </div>
 
 - Keyboard can be turned on and off with a toggle in ControlKeys
-- Position for all elements except ControlKeys is fixed
+- Position for all elements except ControlKeys are fixed
 - ControlKeys will get attach on top of the keyboard when it appears
 - ControlKey onwards all the grid cells will be filled with a total of 36 buttons as per section
-- Use daisyUI components and no need to use custom colors
+- Use daisyUI components and use btn-<type> for colors
 - 2 layers of grid is covered by both "arrows and rest" and "fn keys", i.e. 12 keys each (as shown by the grid diagram).
 - For arrow keys put upward arrow on top of other three
 > Make sure to include a showcase video in PR
