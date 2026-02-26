@@ -7,12 +7,6 @@ https://github.com/user-attachments/assets/30129cfe-424e-4f45-a5e2-4ccc4731d69d
 > Current prototype is implementation of the core (partial) specification.
 
 
-## ToDO
-
-- audio mirror
-- touchscreen mode
-
-
 1. Scope
 
 - This is a **cross-platform remote control application**, implemented using **TypeScript**.
@@ -180,3 +174,12 @@ Layout order (top → bottom):
 ### 11.2 OCR
 
 - Handwritten input recognition.
+
+
+## Reference
+
+Useful references for design and input handling:
+
+* https://github.com/pthsarmah/streamer
+* https://github.com/Unrud/remote-touchpad
+* https://github.com/kitswas/VirtualGamePad
