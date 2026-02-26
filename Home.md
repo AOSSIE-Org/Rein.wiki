@@ -4,7 +4,7 @@
 
 https://github.com/user-attachments/assets/30129cfe-424e-4f45-a5e2-4ccc4731d69d
 
-> Current prototype is implementation of the core (partial) specification.
+> Current prototype is implementation of the core (partial) specification. It'll be a replacement for couch keyboard and gamepad
 
 
 1. Scope
