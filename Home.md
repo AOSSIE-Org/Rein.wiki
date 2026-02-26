@@ -170,9 +170,6 @@ Layout order (top → bottom):
 
 - Remote gamepad with multi client support.
 
-### 11.2 OCR
-
-- Handwritten input recognition.
 
 
 ## Reference
