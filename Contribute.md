@@ -162,6 +162,7 @@ The following must be implemented and verified **before** UI polish or optional 
 
 Useful references for design and input handling:
 
-* [https://github.com/Unrud/remote-touchpad](https://github.com/Unrud/remote-touchpad)
-* [https://github.com/kitswas/VirtualGamePad](https://github.com/kitswas/VirtualGamePad)
+* https://github.com/pthsarmah/streamer
+* https://github.com/Unrud/remote-touchpad
+* https://github.com/kitswas/VirtualGamePad
 
