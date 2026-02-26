@@ -168,8 +168,7 @@ Layout order (top → bottom):
 
 ### 11.1 Gamepad
 
-- Remote gamepad support.
-- Multiple simultaneous connections.
+- Remote gamepad with multi client support.
 
 ### 11.2 OCR
 
