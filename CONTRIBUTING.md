@@ -1,7 +1,6 @@
 * star the repo
 * Access to windows, linux wayland and macos, either on bare metal or VM is mandatory to test functionality
 * Check pinned issues for issues needing immediate attention
-* Avoid DMs, org rules doesn't allow it
 * Simplicity, modularity and realtime behavior (i.e. failure over delay) is the priority
 * Understand the project beyond what an LLM can provide. PR count is less important than real understanding. Do not let LLMs define the “how.”
 * Avoid unnecessary complexity, over-optimization, hardcoded values, LLM suggested bounties
@@ -16,3 +15,4 @@ Analyze: https://github.com/pthsarmah/streamer
 
 * Mark duplicate issues and PRs, and reference the original ones.
 * When ever submitting a new feature/behavior, add it to the PR template functionality checklist as well
+* be careful when addressing changes suggested by coderabbit, as they can be problematic
