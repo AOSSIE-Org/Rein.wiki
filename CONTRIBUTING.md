@@ -16,3 +16,4 @@ Analyze: https://github.com/pthsarmah/streamer
 * Mark duplicate issues and PRs, and reference the original ones.
 * When ever submitting a new feature/behavior, add it to the PR template functionality checklist as well
 * be careful when addressing changes suggested by coderabbit, as they can be problematic
+* no one checks github notification discussion be in discord channel
