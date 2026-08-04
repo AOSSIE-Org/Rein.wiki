@@ -1,181 +1,26 @@
+# Welcome to Rein
 
-## Demo
+Rein is an open-source, cross-platform remote input system that transforms any phone, tablet, or browser into a powerful wireless controller for your desktop. Using modern WebRTC-based communication and native platform input drivers, Rein delivers low-latency trackpad, keyboard, clipboard, and live screen sharing entirely over your local network without requiring cloud services or external accounts.
 
-
-https://github.com/user-attachments/assets/30129cfe-424e-4f45-a5e2-4ccc4731d69d
-
-> Current prototype is implementation of the core (partial) specification. It'll be a replacement for couch keyboard and gamepad
-
-
-1. Scope
-
-- This is a **cross-platform remote control application**, implemented using **TypeScript**.
-- Preferably, a **single port** is responsible for:
-  - Serving the frontend.
-  - Receiving and injecting remote input events.
-
-- Intended for **LAN usage only**.
-- Avoids system-level dependencies when possible.
+The project is a **GSoC 2026** project under [AOSSIE](https://aossie.gitlab.io/).
 
 ---
 
-## 2. Core Input Functionality (Priority)
+## Table of Contents
 
-These must be implemented and verified **before** UI polish or configuration UX.
-
-- Remote cursor movement.
-- Remote mouse clicks:
-  - Left click
-  - Right click
-
-- Remote scrolling.
-- Remote keyboard input using the **client device’s system keyboard**.
-
----
-
-## 3. Settings Interface (`/settings`)
-
-### 3.1 Settings Page
-
-- Browser-accessible `/settings` route.
-- Displays:
-  - Editable IP address.
-  - Editable port.
-
-- Toggles: [New]
-  - Inverse scroll
-
-- Default values shown on first launch.
-- User can modify and save values.
+| Section | Description |
+|---|---|
+| [Architecture Overview](Architecture-Overview) | End-to-end system design, werift WebRTC architecture, and system data flow |
+| [Server Architecture](server-architecture) | Node/Nitro server architecture, WebRTCManager, and SseTransport log streaming |
+| [Signaling Architecture](signaling-architecture) | WebSocket signaling (/ws), single RTCPeerConnection, and ICE exchange |
+| [Input System](input-system) | Gesture recognition, dual DataChannels, and cross-platform input injection |
+| [Screen Streaming](screen-streaming) | GStreamer H.264 pipeline, local UDP relay, and platform capture providers |
+| [Platform Drivers](Platform-Drivers) | Linux (/dev/uinput via Koffi FFI), macOS (CoreGraphics), and Windows drivers |
+| [Authentication & Security](Authentication-&-Security) | Authentication flow, token persistence, and local security model |
+| [Electron Wrapper](Electron-Wrapper) | Desktop application architecture, single instance lock, and packaging |
+| [Development Guide](Development-Guide) | Building, running, testing, and contributing to Rein |
+| [Configuration Reference](Configuration-Reference) | Available configuration options and runtime settings |
+| [HTTP & DataChannel API](endpoints) | Complete REST, WebSocket (/ws), and DataChannel protocol reference |
 
 ---
 
-### 3.2 Connection Access Information
-
-- Displays:
-  - Clickable link:
-    `<LAN_IP>:<PORT>/trackpad`
-  - QR code encoding the same URL.
-
-- On save:
-  - The link is regenerated and redirected.
-  - The QR code is regenerated.
-
----
-
-## 4. Trackpad Page Layout (`/trackpad`)
-
-Layout order (top → bottom):
-
-1. Navigation bar (Trackpad / Settings)
-2. Trackpad area
-3. Control keys + extra keys
-4. Keyboard
-
----
-
-## 5. Trackpad Area
-
-- **Cursor Mode**:
-  - Acts as a standard trackpad.
-
-- **Scroll Mode**:
-  - One-finger scrolling in any direction.
-
----
-
-## 6. Control Keys Section
-
-- **Modifier control**:
-
-  > Intended for key combinations (e.g. Ctrl, Shift, Ctrl+Shift+V).
-
-  - Buffer to capture keys, value of buffer will be always visible in the trackpad region, and the trackpad behaviour wont be affected.
-  - States:
-   - Hold
-    - All keys pressed after will be captured in buffer not sent
-    - All keys captured will be displayed in the trackpad area
-   - Press
-    - Press and hold all captured keys
-   - Release
-    - Reset state and buffer
-
-
-- Copy
-- Paste
-- Mode toggle (Cursor / Scroll)
-- Right click
-- keyboard toggle [New]
-
----
-
-## 7. Extra Keys Section
-
-- Keys commonly missing from mobile keyboards.
-- Includes (but is not limited to):
-  - Delete
-  - Windows / Meta
-  - Ctrl
-  - Shift
-  - Alt
-  - Tab
-  - Fn (12)
-  - Media keys
-  - Arrow keys
-  - print screen
-
----
-
-## 8. Keyboard Input
-
-- Uses the **client device’s system keyboard**.
-- No custom keyboard UI is implemented.
-- Keyboard input is sent **directly to the server**.
-- If viable keyboard should be always visible.
-
----
-
-## 9. PWA Support
-
-> Helpful only if a stable local address can be provided for the server.
-
-- The web application is installable as a PWA.
-- Once installed, the user should not need to:
-  - Re-scan a QR code.
-  - Manually revisit the URL for regular use.
-
----
-
-## 10. Packaging & Distribution
-
-### 10.1 Desktop Packaging (Optional Paths)
-
-- The application may be packaged using:
-  - **Tauri**, if achievable without deep Rust knowledge.
-  - Otherwise, **Electron**.
-
-### 10.2 Platform Distribution
-
-- **Linux**:
-  - Distributed **only as Flatpak**.
-
-- **Other desktop platforms**:
-  - Distributed as standalone executables.
-
----
-
-## 11. Future Expansion
-
-### 11.1 Gamepad
-
-- Remote gamepad with multi client support.
-
-
-
-## Reference
-
-Useful references for design and input handling:
-
-* https://github.com/pthsarmah/streamer
-* https://github.com/Unrud/remote-touchpad
-* https://github.com/kitswas/VirtualGamePad
