@@ -4,8 +4,6 @@ Rein is an open-source, cross-platform remote input system and screen mirror tha
 
 https://github.com/user-attachments/assets/d18f36c0-9a10-461c-af67-c94fed059dbb
 
-The project is a **GSoC 2026** project under [AOSSIE](https://aossie.gitlab.io/).
-
 ---
 
 ## Table of Contents
